@@ -216,6 +216,11 @@ AI 助手会读现有的峰哥人格作为模板，通过跟你对话提取关�
 
 — **Leaf**
 
+## 峰哥数字人
+
+- https://github.com/w466747380/talk-to-fengge-live
+  这个 Project 支持了与峰哥实时视频对话；
+
 ## 致谢
 
 - [LiveKit](https://github.com/livekit/livekit) — 实时音视频框架
